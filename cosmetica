@@ -1,0 +1,12 @@
+package com.nafrix.launcher
+
+object HudConfig {
+    var enableSky = true
+    var enableSwordTrail = true
+    var enableHat = true
+    var showFps = true
+    var showCoords = true
+    var showEffects = true
+    var accentColor = 0xFFCE422B.toInt()
+    var swordTrailColor = 0xFFCE422B.toInt()
+}
